@@ -1,5 +1,46 @@
 .about {
-    background-color: darkgreen;
-    text-align: center;
-    padding: 15px;
+    display: flex;
+    justify-content: center;
+    padding: 24px 20px 64px;
+}
+
+.about__content {
+    max-width: 560px;
+}
+
+.about__title {
+    font-family: var(--font-title);
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.about__subtitle {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.about__paragraph {
+    margin-top: 16px;
+    font-family: var(--font-title);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (width>=768px) {
+    .about {
+        padding: 40px 20px 100px;
+    }
+
+    .about__title {
+        font-size: 36px;
+    }
+
+    .about__subtitle {
+        font-size: 16px;
+    }
+
+    .about__paragraph {
+        margin-top: 20px;
+        font-size: 16px;
+    }
 }
